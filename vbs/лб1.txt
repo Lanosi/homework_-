@@ -1,0 +1,16 @@
+Option Explicit
+
+Dim S, Kod_press_button, W
+
+S = InputBox(vbLf & "Напишите анекдот", _
+    "Окно ввода (Рожнов Артём Дмитриевич)", , 13500, 7000)
+
+Kod_press_button = MsgBox(S, vbCritical + vbRetryCancel + vbDefaultButton1, _
+    "Окно сообщений (Рожнов Артём Дмитриевич)")
+
+Set W = CreateObject("WScript.Shell")
+
+W.Popup "Код прошлой нажатой кнопки " & Kod_press_button, , _
+    "Окно сообщений (Рожнов Артём Дмитриевич)", vbExclamation
+
+Set W = Nothing

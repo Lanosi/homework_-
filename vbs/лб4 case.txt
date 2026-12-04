@@ -1,0 +1,21 @@
+
+Option Explicit
+
+Dim X, Y
+
+X = CDate(InputBox("Введите дату", _
+    "Окно ввода (Рожнов Артём Дмитриевич)"))
+
+Select Case Month(X)
+    Case 12, 1, 2
+        Y = "зима"
+    Case 3 To 5
+        Y = "весна"
+    Case 6 To 8
+        Y = "лето"
+    Case 9 To 11
+        Y = "осень"
+End Select
+
+MsgBox "X = " & X & vbLf & "Y = " & Y, _
+    vbOKOnly, "Окно сообщений (Рожнов Артём Дмитриевич)"

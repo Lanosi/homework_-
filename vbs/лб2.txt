@@ -1,0 +1,19 @@
+
+Option Explicit
+
+Const City = "Морио"
+Const Street = "Каменная"
+Const HouseNumber = "1337"
+Const ApartmentNumber = "666"
+
+Dim variable1, variable2
+
+variable1 = City & ", " & Street & ", " & HouseNumber & ", " & ApartmentNumber
+
+variable2 = "Я живу в городе " & City & " на улице " & Street & _
+            " в доме " & HouseNumber & ", квартира " & ApartmentNumber & "."
+
+MsgBox City & vbLf & Street & vbLf & HouseNumber & vbLf & _
+       ApartmentNumber & vbLf & variable1 & vbLf & variable2, _
+       vbOKOnly + vbSystemModal, _
+       "Окно сообщений (Рожнов Артём Дмитриевич)"

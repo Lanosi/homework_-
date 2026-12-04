@@ -1,0 +1,69 @@
+
+Option Explicit
+
+Dim n, i, a(), b(), c()
+Dim s
+
+Randomize
+
+n = InputBox("Введите количество элементов массива:", _
+             "Окно ввода (Рожнов Артём Дмитриевич)")
+
+If Not IsNumeric(n) Or n = "" Then
+    MsgBox "Некорректное значение!", vbExclamation, "Ошибка"
+    WScript.Quit
+End If
+
+n = CLng(n)
+
+If n < 1 Then
+    MsgBox "Количество элементов должно быть больше нуля!", _
+           vbExclamation, "Ошибка"
+    WScript.Quit
+End If
+
+ReDim a(n - 1)
+ReDim b(n - 1)
+ReDim c(n - 1)
+
+' Генерация исходных массивов
+For i = 0 To n - 1
+    a(i) = Round(Rnd * 10, 2)
+    b(i) = Round(Rnd * 10, 2)
+Next
+
+' Вызов пользовательской процедуры
+Calculate a, b, c
+
+' Формирование результата
+s = "Исходные данные:" & vbLf
+
+For i = 0 To n - 1
+    s = s & "a(" & i + 1 & ") = " & a(i) & _
+        "    b(" & i + 1 & ") = " & b(i) & vbLf
+Next
+
+s = s & vbLf & "Результаты:" & vbLf
+
+For i = 0 To n - 1
+    s = s & "c(" & i + 1 & ") = " & _
+        FormatNumber(c(i), 2) & vbLf
+Next
+
+MsgBox s, vbOKOnly, _
+       "Окно сообщений (Рожнов Артём Дмитриевич)"
+
+
+' Пользовательская процедура вычисления
+Sub Calculate(arrA, arrB, arrC)
+
+    Dim i, x
+
+    i = 0
+
+    For Each x In arrA
+        arrC(i) = x * arrB(i)
+        i = i + 1
+    Next
+
+End Sub

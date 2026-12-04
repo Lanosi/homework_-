@@ -1,0 +1,11 @@
+Const City = "Морио"
+Const Street = "Каменная"
+Const HouseNumber = "1337"
+Const ApartmentNumber = "666"
+ 
+ variable1 = (City  & ", " & Street  & ", " & HouseNumber  & ", " & ApartmentNumber)
+ variable2 = ("Я живу в городе " & City & " на улице " & Street & " в доме " & HouseNumber & ", квартира " & ApartmentNumber & ".")
+ 
+MsgBox City & vbLF & Street & vbLF & HouseNumber & vbLF & ApartmentNumber &_
+vbLF & variable1 & vbLF & variable2,_
+1 + 4096, "Окно сообщений 2 лабы"

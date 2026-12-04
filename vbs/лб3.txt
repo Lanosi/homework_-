@@ -1,0 +1,16 @@
+
+Option Explicit
+
+Dim TimeTable(1,2)
+
+TimeTable(0,0) = #7:00#
+TimeTable(0,1) = #8:28#
+TimeTable(0,2) = #11:11#
+
+TimeTable(1,0) = #16:59#
+TimeTable(1,1) = #18:18#
+TimeTable(1,2) = #19:00#
+
+MsgBox TimeTable(0,0) & " " & TimeTable(0,1) & " " & TimeTable(0,2) & vbLf & _
+       TimeTable(1,0) & " " & TimeTable(1,1) & " " & TimeTable(1,2), _
+       vbOKOnly, "Таблица времени"

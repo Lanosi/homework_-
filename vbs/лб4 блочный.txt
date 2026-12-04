@@ -1,0 +1,18 @@
+
+Option Explicit
+
+Dim X, Y
+
+X = CDate(InputBox("Введите дату", _
+    "Окно ввода (Рожнов Артём Дмитриевич)"))
+
+If X < CDate("01.01.1900") Then
+    Y = 19
+ElseIf X < CDate("01.01.2000") Then
+    Y = 20
+Else
+    Y = 21
+End If
+
+MsgBox "X = " & X & vbLf & "Y = " & Y, _
+    vbOKOnly, "Окно сообщений (Рожнов Артём Дмитриевич)"

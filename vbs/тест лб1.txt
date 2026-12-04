@@ -1,0 +1,8 @@
+S = InputBox(vbLF & "Напишите анекдот", _
+ "Окно приколов", , 13500, 7000)
+Kod_press_button = MsgBox (S, vbCritical + vbRetryCancel + vbDefaultButton1,_
+ "Прикол, ладно это вывод сообщения")
+ Set W = CreateObject("WScript.Shell")
+W.Popup "Код прошлой нажатой кнопки " & Kod_press_button _
+ , , _ 
+ "Окно Пупов",vbExclamation
